@@ -1,4 +1,4 @@
-# Digital Displayer using DE1-SOC FPGA Board
+# Reverse-Pendulum-Control
 
 ## Project Overview
 Using Verilog, we designed and implemented a digital displayer on a DE1-SOC FPGA board. This displayer shows a horizontal line with a vertical line centered in the middle of the horizontal line, allowing the vertical line to move either left or right in degrees by pressing switches. This is the final project by John and Dipesh for ECE 287 at Miami University.
