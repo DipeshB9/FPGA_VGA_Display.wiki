@@ -40,6 +40,9 @@ The verified design was synthesized and uploaded to the DE1-SOC FPGA board using
 ## Results
 When deployed, the system successfully displayed a horizontal line with a vertical line centered on the screen. The vertical line moved left or right in response to switch inputs, providing an interactive display.
 
+Here are the mathematical models that define the dynamics of the system. 
+[CamScanner 12-11-2024 22.43 2.pdf](https://github.com/user-attachments/files/18105222/CamScanner.12-11-2024.22.43.2.pdf)
+
 ## Challenges
 1. **VGA Timing Calibration**: Ensuring correct synchronization pulses for proper display.
 2. **Debouncing Switch Inputs**: Required additional logic to filter out noise from user input.
